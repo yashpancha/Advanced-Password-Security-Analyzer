@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request
-from db import create_table, save_analysis, get_history
+from database.db import create_table, save_analysis, get_history
 from html import escape
 
 from analyzer.strength import analyze_password
