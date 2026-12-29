@@ -1,0 +1,169 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080f1f;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 45px 18px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1 {
+    color: #60a5fa;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.dashboard-card {
+    background: #172337;
+    border: 1px solid #293b55;
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color: #93c5fd;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+label {
+    display: block;
+    color: #cbd5e1;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.password-field {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.password-field input {
+    flex: 1;
+    min-width: 0;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #3b82f6;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.generate-btn {
+    background: #059669;
+}
+
+.generate-btn:hover {
+    background: #047857;
+}
+
+.strength-container {
+    width: 100%;
+    margin: 15px 0 20px;
+    text-align: left;
+}
+
+.strength-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+#strengthText {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.strength-background {
+    height: 10px;
+    background: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    width: 0%;
+    height: 100%;
+    background: #ef4444;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+}
+
